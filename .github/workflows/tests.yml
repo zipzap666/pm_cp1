@@ -46,6 +46,7 @@ jobs:
           rsync -a --delete \
             --exclude=".git/" \
             --exclude="src/formatPrice.js" \
+            --exclude="src/convertCurrency.js" \
             ./ ../public-main/
 
       - name: Push to main
